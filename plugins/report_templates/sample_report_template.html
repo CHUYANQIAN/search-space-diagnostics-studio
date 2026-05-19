@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{{ project_info.project_name }} - Sample Report Template</title>
+</head>
+<body>
+  <h1>{{ project_info.project_name }} / Sample Custom Report</h1>
+  <h2>Executive Summary / 初步结论</h2>
+  <pre>{{ preliminary_summary }}</pre>
+  <h2>Detailed Interpretation / 详细解读</h2>
+  <pre>{{ detailed_summary }}</pre>
+  <h2>Recommendations</h2>
+  <ul>
+  {% for item in recommendations %}
+    <li><strong>{{ item.priority }}</strong> - {{ item.title }}: {{ item.action }}</li>
+  {% endfor %}
+  </ul>
+</body>
+</html>

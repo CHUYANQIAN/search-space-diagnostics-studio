@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security issue
+    url: https://github.com/qianchuyan409019/search-space-diagnostics-studio/security/advisories/new
+    about: Please report security issues privately when possible.

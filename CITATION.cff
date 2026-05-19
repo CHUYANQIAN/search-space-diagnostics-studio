@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: Search Space Diagnostics Studio
+message: If you use this software in research, please cite it using this metadata.
+type: software
+authors:
+  - family-names: QIAN
+    given-names: CHUYAN
+    name: 钱楚琰 (CHUYAN QIAN)
+license: MIT
+version: 1.0.0
+date-released: 2026-05-19
+repository-code: "https://github.com/qianchuyan409019/search-space-diagnostics-studio"
+abstract: Local Streamlit platform for diagnosing optimization and hyperparameter search spaces with trial data, custom fitness sampling, raw dataset profiling, plugins, and rule-based interpretations.

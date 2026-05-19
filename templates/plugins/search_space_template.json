@@ -1,0 +1,20 @@
+{
+  "model_name": "Random Forest",
+  "task_type": "classification",
+  "search_space": {
+    "n_estimators": {
+      "type": "categorical",
+      "values": [50, 100, 200]
+    },
+    "max_depth": {
+      "type": "int",
+      "low": 2,
+      "high": 20,
+      "step": 1
+    },
+    "max_features": {
+      "type": "categorical",
+      "values": ["sqrt", "log2", null]
+    }
+  }
+}

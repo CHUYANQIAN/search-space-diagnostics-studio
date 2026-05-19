@@ -1,0 +1,41 @@
+[project]
+name = "search-space-diagnostics-studio"
+version = "1.0.0"
+description = "A local Streamlit studio for diagnosing optimization and hyperparameter search spaces."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "钱楚琰 (CHUYAN QIAN)" }
+]
+dependencies = [
+  "streamlit",
+  "pandas",
+  "numpy",
+  "scikit-learn",
+  "scipy",
+  "matplotlib",
+  "plotly",
+  "openpyxl",
+  "joblib",
+  "jinja2",
+]
+
+[project.optional-dependencies]
+advanced = [
+  "shap",
+  "optuna",
+  "SALib",
+  "xgboost",
+  "lightgbm",
+  "catboost",
+]
+
+[project.urls]
+Homepage = "https://github.com/qianchuyan409019/search-space-diagnostics-studio"
+Repository = "https://github.com/qianchuyan409019/search-space-diagnostics-studio"
+Issues = "https://github.com/qianchuyan409019/search-space-diagnostics-studio/issues"
+Discussions = "https://github.com/qianchuyan409019/search-space-diagnostics-studio/discussions"
+
+[tool.setuptools]
+py-modules = []
